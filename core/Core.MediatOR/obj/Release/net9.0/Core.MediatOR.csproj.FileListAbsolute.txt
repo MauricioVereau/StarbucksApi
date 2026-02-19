@@ -1,0 +1,12 @@
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\core\Core.MediatOR\bin\Release\net9.0\Core.MediatOR.deps.json
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\core\Core.MediatOR\bin\Release\net9.0\Core.MediatOR.dll
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\core\Core.MediatOR\bin\Release\net9.0\Core.MediatOR.pdb
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\core\Core.MediatOR\obj\Release\net9.0\Core.MediatOR.csproj.AssemblyReference.cache
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\core\Core.MediatOR\obj\Release\net9.0\Core.MediatOR.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\core\Core.MediatOR\obj\Release\net9.0\Core.MediatOR.AssemblyInfoInputs.cache
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\core\Core.MediatOR\obj\Release\net9.0\Core.MediatOR.AssemblyInfo.cs
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\core\Core.MediatOR\obj\Release\net9.0\Core.MediatOR.csproj.CoreCompileInputs.cache
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\core\Core.MediatOR\obj\Release\net9.0\Core.MediatOR.dll
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\core\Core.MediatOR\obj\Release\net9.0\refint\Core.MediatOR.dll
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\core\Core.MediatOR\obj\Release\net9.0\Core.MediatOR.pdb
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\core\Core.MediatOR\obj\Release\net9.0\ref\Core.MediatOR.dll

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "5RK1akcADbg=",
+  "success": true,
+  "projectFilePath": "E:\\App .Net 9\\Starbucks\\core\\Core.Mappy\\Core.Mappy.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\mauri\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.4\\microsoft.extensions.dependencyinjection.abstractions.9.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

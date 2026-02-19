@@ -1,0 +1,12 @@
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\core\Core.Mappy\bin\Debug\net9.0\Core.Mappy.deps.json
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\core\Core.Mappy\bin\Debug\net9.0\Core.Mappy.dll
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\core\Core.Mappy\bin\Debug\net9.0\Core.Mappy.pdb
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\core\Core.Mappy\obj\Debug\net9.0\Core.Mappy.csproj.AssemblyReference.cache
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\core\Core.Mappy\obj\Debug\net9.0\Core.Mappy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\core\Core.Mappy\obj\Debug\net9.0\Core.Mappy.AssemblyInfoInputs.cache
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\core\Core.Mappy\obj\Debug\net9.0\Core.Mappy.AssemblyInfo.cs
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\core\Core.Mappy\obj\Debug\net9.0\Core.Mappy.csproj.CoreCompileInputs.cache
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\core\Core.Mappy\obj\Debug\net9.0\Core.Mappy.dll
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\core\Core.Mappy\obj\Debug\net9.0\refint\Core.Mappy.dll
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\core\Core.Mappy\obj\Debug\net9.0\Core.Mappy.pdb
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\core\Core.Mappy\obj\Debug\net9.0\ref\Core.Mappy.dll

@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\core\Core.Mappy\Core.Mappy.csproj" />
+    <ProjectReference Include="..\..\core\Core.MediatOR\Core.MediatOR.csproj" />
+    <ProjectReference Include="..\Starbucks.Persistence\Starbucks.Persistence.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Abstractions\" />
+    <Folder Include="Categories\Queries\" />
+    <Folder Include="Coffes\" />
+    <Folder Include="Coffes\Commands\" />
+    <Folder Include="Coffes\DTOs\" />
+    <Folder Include="Coffes\Queries\" />
+    <Folder Include="Exceptions\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Azure.Data.Tables" Version="12.10.0" />
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="11.11.0" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="9.0.1" />
+  </ItemGroup>
+
+</Project>

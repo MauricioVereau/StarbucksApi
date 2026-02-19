@@ -1,0 +1,48 @@
+@Starbucks.Api_HostAddress = http://localhost:5100
+
+GET {{ Starbucks.Api_HostAddress }}/api/categories
+Accept: application/json
+
+###
+POST {{ Starbucks.Api_HostAddress }}/api/coffes
+Accept: application/json
+Content-Type: application/json
+
+{
+    "name": "Café Test2",
+    "description": "Café muy bueno prueba222",
+    "price": 90,
+    "categoryId": 2,
+    "imagen": ""
+}
+
+###
+PUT {{ Starbucks.Api_HostAddress }}/api/coffes/019B8CCE-C9D0-734D-B267-EF58CB7A7F9E
+Accept: application/json
+Content-Type: application/json
+
+{
+    "name": "Café Actualizado",
+    "description": "Café actualizado",
+    "price": 90,
+    "categoryId": 2,
+    "imagen": ""
+}
+
+####
+Get {{ Starbucks.Api_HostAddress }}/api/coffes/019B8CCE-C9D0-734D-B267-EF58CB7A7F9E
+Accept: application/json
+
+
+####
+Delete {{ Starbucks.Api_HostAddress }}/api/coffes/019B8CCE-C9D0-734D-B267-EF58CB7A7F9E
+Accept: application/json
+
+
+####
+Get {{ Starbucks.Api_HostAddress }}/api/coffes
+Accept: application/json
+
+###
+GET https://appdevstdevwestarbucksmv.table.core.windows.net/CafeCategories?$filter=(Id%20eq%203)&sp=r&st=2026-01-13T04:21:22Z&se=2026-01-13T12:36:22Z&spr=https&sv=2024-11-04&sig=xkopmxKe3WfKt1zoE%2F5ZGtbuaZdvRjIY2MDrUPEq%2F6A%3D&tn=CafeCategories
+Accept: application/json

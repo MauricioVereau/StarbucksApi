@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\App .Net 9\\Starbucks\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C0028F29-56D4-419B-B5D8-C3D9A7A8CADF}|src\\Starbucks.Domain\\Starbucks.Domain.csproj|e:\\app .net 9\\starbucks\\src\\starbucks.domain\\categoryenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0028F29-56D4-419B-B5D8-C3D9A7A8CADF}|src\\Starbucks.Domain\\Starbucks.Domain.csproj|solutionrelative:src\\starbucks.domain\\categoryenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0028F29-56D4-419B-B5D8-C3D9A7A8CADF}|src\\Starbucks.Domain\\Starbucks.Domain.csproj|e:\\app .net 9\\starbucks\\src\\starbucks.domain\\coffeingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0028F29-56D4-419B-B5D8-C3D9A7A8CADF}|src\\Starbucks.Domain\\Starbucks.Domain.csproj|solutionrelative:src\\starbucks.domain\\coffeingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB3AD84E-5813-48F2-A0A7-60B72CD89E2A}|src\\Starbucks.Application\\Starbucks.Application.csproj|e:\\app .net 9\\starbucks\\src\\starbucks.application\\flavors\\queries\\flavorget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB3AD84E-5813-48F2-A0A7-60B72CD89E2A}|src\\Starbucks.Application\\Starbucks.Application.csproj|solutionrelative:src\\starbucks.application\\flavors\\queries\\flavorget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB3AD84E-5813-48F2-A0A7-60B72CD89E2A}|src\\Starbucks.Application\\Starbucks.Application.csproj|e:\\app .net 9\\starbucks\\src\\starbucks.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB3AD84E-5813-48F2-A0A7-60B72CD89E2A}|src\\Starbucks.Application\\Starbucks.Application.csproj|solutionrelative:src\\starbucks.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CoffeIngredient.cs",
+              "DocumentMoniker": "E:\\App .Net 9\\Starbucks\\src\\Starbucks.Domain\\CoffeIngredient.cs",
+              "RelativeDocumentMoniker": "src\\Starbucks.Domain\\CoffeIngredient.cs",
+              "ToolTip": "E:\\App .Net 9\\Starbucks\\src\\Starbucks.Domain\\CoffeIngredient.cs",
+              "RelativeToolTip": "src\\Starbucks.Domain\\CoffeIngredient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T00:59:46.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CategoryEnum.cs",
+              "DocumentMoniker": "E:\\App .Net 9\\Starbucks\\src\\Starbucks.Domain\\CategoryEnum.cs",
+              "RelativeDocumentMoniker": "src\\Starbucks.Domain\\CategoryEnum.cs",
+              "ToolTip": "E:\\App .Net 9\\Starbucks\\src\\Starbucks.Domain\\CategoryEnum.cs",
+              "RelativeToolTip": "src\\Starbucks.Domain\\CategoryEnum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T23:45:06.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "E:\\App .Net 9\\Starbucks\\src\\Starbucks.Application\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\Starbucks.Application\\DependencyInjection.cs",
+              "ToolTip": "E:\\App .Net 9\\Starbucks\\src\\Starbucks.Application\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\Starbucks.Application\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T06:03:54.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FlavorGet.cs",
+              "DocumentMoniker": "E:\\App .Net 9\\Starbucks\\src\\Starbucks.Application\\Flavors\\Queries\\FlavorGet.cs",
+              "RelativeDocumentMoniker": "src\\Starbucks.Application\\Flavors\\Queries\\FlavorGet.cs",
+              "ToolTip": "E:\\App .Net 9\\Starbucks\\src\\Starbucks.Application\\Flavors\\Queries\\FlavorGet.cs",
+              "RelativeToolTip": "src\\Starbucks.Application\\Flavors\\Queries\\FlavorGet.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T06:03:39.38Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\src\Starbucks.Persistence\bin\Debug\net9.0\Starbucks.Persistence.deps.json
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\src\Starbucks.Persistence\bin\Debug\net9.0\Starbucks.Persistence.runtimeconfig.json
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\src\Starbucks.Persistence\bin\Debug\net9.0\Starbucks.Persistence.dll
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\src\Starbucks.Persistence\bin\Debug\net9.0\Starbucks.Persistence.pdb
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\src\Starbucks.Persistence\bin\Debug\net9.0\Starbucks.Domain.dll
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\src\Starbucks.Persistence\bin\Debug\net9.0\Starbucks.Domain.pdb
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\src\Starbucks.Persistence\obj\Debug\net9.0\Starbucks.Persistence.csproj.AssemblyReference.cache
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\src\Starbucks.Persistence\obj\Debug\net9.0\Starbucks.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\src\Starbucks.Persistence\obj\Debug\net9.0\Starbucks.Persistence.AssemblyInfoInputs.cache
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\src\Starbucks.Persistence\obj\Debug\net9.0\Starbucks.Persistence.AssemblyInfo.cs
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\src\Starbucks.Persistence\obj\Debug\net9.0\Starbucks.Persistence.csproj.CoreCompileInputs.cache
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\src\Starbucks.Persistence\obj\Debug\net9.0\Starbuck.5D841616.Up2Date
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\src\Starbucks.Persistence\obj\Debug\net9.0\Starbucks.Persistence.dll
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\src\Starbucks.Persistence\obj\Debug\net9.0\refint\Starbucks.Persistence.dll
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\src\Starbucks.Persistence\obj\Debug\net9.0\Starbucks.Persistence.pdb
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\src\Starbucks.Persistence\obj\Debug\net9.0\Starbucks.Persistence.genruntimeconfig.cache
+C:\Users\mauri\Documents\Dotnet 9\Starbucks\src\Starbucks.Persistence\obj\Debug\net9.0\ref\Starbucks.Persistence.dll
